@@ -20,7 +20,7 @@
     "lru-cache": "^11.0.2",
     "lucide-react": "^0.474.0",
     "mongoose": "^8.9.5",
-    "next": "^15.1.6",
+    "next": "15.1.11",
     "next-auth": "^4.24.11",
     "rate-limiter-flexible": "^5.0.5",
     "react": "^19.0.0",
